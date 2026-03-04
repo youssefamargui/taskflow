@@ -1,0 +1,13 @@
+.sidebar {
+    width: 240px;
+    border-right: 1px solid #ccc; /* Adjust the border style and color as needed */
+    transition: margin-left 0.3s ease, opacity 0.3s ease; /* Adjust the duration and timing function as needed */
+    margin-left: 0; /* Set initial margin-left */
+    opacity: 1; /* Set initial opacity */
+}
+
+/* Example of a class to modify the sidebar */
+.sidebar.collapsed {
+    margin-left: -240px; /* Adjust this value based on your layout */
+    opacity: 0; /* Adjust opacity when collapsed */
+}
